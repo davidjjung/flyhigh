@@ -50,20 +50,22 @@ dependencies {
         jarJar.ranged(it, "[1.0.9,)")
     }
 
-    implementation("maven.modrinth:citadel:uzrkhBpn")
-    implementation("maven.modrinth:alexs-mobs(1.21.1):KSgki4uc")
+    implementation("maven.modrinth:citadel:ZkgKf4xj")
+    implementation("maven.modrinth:alexsmobsneo:C1b7Q2me")
 
-    compileOnly("maven.modrinth:alexs-caves-(unofficial-port):pC1MYhqR")
+    compileOnly("maven.modrinth:alexscavesneo:CmTmcM4O")
     compileOnly("maven.modrinth:buzzier-bees:Y12rtT96")
     compileOnly("maven.modrinth:neapolitan:RQ5qgaUC")
-    compileOnly("maven.modrinth:spawn-mod:kmNDEibJ")
+    compileOnly("maven.modrinth:spawn-mod:OgmUYgeL")
+    compileOnly("maven.modrinth:teallib:lZTBRemW")
     compileOnly("maven.modrinth:farmers-delight:GbNuOZ4S")
 
-    runtimeOnly("maven.modrinth:alexs-caves-(unofficial-port):pC1MYhqR")
+    runtimeOnly("maven.modrinth:alexscavesneo:CmTmcM4O")
     runtimeOnly("maven.modrinth:blueprint:5JOCYuQM")
     runtimeOnly("maven.modrinth:buzzier-bees:Y12rtT96")
     runtimeOnly("maven.modrinth:neapolitan:RQ5qgaUC")
-    runtimeOnly("maven.modrinth:spawn-mod:kmNDEibJ")
+    runtimeOnly("maven.modrinth:spawn-mod:OgmUYgeL")
+    runtimeOnly("maven.modrinth:teallib:lZTBRemW")
     runtimeOnly("maven.modrinth:farmers-delight:GbNuOZ4S")
 
     compileOnly("mezz.jei:jei-${project.mc_version}-neoforge-api:${project.jei}")

@@ -37,7 +37,7 @@ side = "BOTH"
 [[dependencies.fly_high]]
 modId = "alexsmobs"
 type = "required"
-versionRange = "[1.22.17,)"
+versionRange = "[1.22.10,)"
 ordering = "AFTER"
 side = "BOTH"
 
@@ -51,7 +51,7 @@ side = "BOTH"
 [[dependencies.fly_high]]
 modId = "alexscaves"
 type = "optional"
-versionRange = "[2.0.10,)"
+versionRange = "[2.0.4,)"
 ordering = "AFTER"
 side = "BOTH"
 

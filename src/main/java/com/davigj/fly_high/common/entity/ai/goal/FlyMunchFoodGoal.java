@@ -42,7 +42,7 @@ public class FlyMunchFoodGoal extends MoveToBlockGoal {
                 return ACCompat.isOpen(state) && this.ticksWaited < 40;
             }
         }
-        Predicate<BlockPos> oldOrNot = wow -> wow == pos;
+        Predicate<BlockPos> oldOrNot = wow -> wow != null && wow.equals(pos);
         boolean oldFood = Arrays.stream(((IPickyEater) fly).getOldFoodPosList()).anyMatch(oldOrNot);
         return fly.level().getEntitiesOfClass(Player.class, new AABB(pos).inflate(2)).isEmpty() && (state.is(FHBlockTags.FLY_PAPER) ||
                 (state.is(FHBlockTags.FLY_FOOD) && !state.is(FHBlockTags.FLY_FOOD_BLACKLIST)))
@@ -112,9 +112,10 @@ public class FlyMunchFoodGoal extends MoveToBlockGoal {
             if (!currentState.is(FHBlockTags.FLY_PAPER)) {
                 BlockParticleOption munch = new BlockParticleOption(ParticleTypes.BLOCK, currentState);
                 Vec3 flyEye = fly.getEyePosition();
-                ((ServerLevel) fly.level()).sendParticles(munch.setPos(currentPos),
-                        flyEye.x, flyEye.y + 0.05, flyEye.z, 1, 0, 0.05D, 0, 0.15D);
-
+                if (fly.level() instanceof ServerLevel server) {
+                    server.sendParticles(munch.setPos(currentPos),
+                            flyEye.x, flyEye.y + 0.05, flyEye.z, 1, 0, 0.05D, 0, 0.15D);
+                }
                 double voiceMod = fly.getRandom().nextGaussian() * 0.4;
                 fly.playSound(SoundEvents.GENERIC_EAT, 0.12F, (float) (1.6F + voiceMod));
             }
