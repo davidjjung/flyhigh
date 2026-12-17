@@ -52,17 +52,16 @@ dependencies {
 
     implementation("maven.modrinth:citadel:ZkgKf4xj")
     implementation("maven.modrinth:alexsmobsneo:C1b7Q2me")
+    implementation("maven.modrinth:blueprint:mXKFxfXV")
+    implementation("maven.modrinth:buzzier-bees:Y12rtT96")
 
     compileOnly("maven.modrinth:alexscavesneo:CmTmcM4O")
-    compileOnly("maven.modrinth:buzzier-bees:Y12rtT96")
     compileOnly("maven.modrinth:neapolitan:RQ5qgaUC")
     compileOnly("maven.modrinth:spawn-mod:OgmUYgeL")
     compileOnly("maven.modrinth:teallib:lZTBRemW")
     compileOnly("maven.modrinth:farmers-delight:GbNuOZ4S")
 
     runtimeOnly("maven.modrinth:alexscavesneo:CmTmcM4O")
-    runtimeOnly("maven.modrinth:blueprint:5JOCYuQM")
-    runtimeOnly("maven.modrinth:buzzier-bees:Y12rtT96")
     runtimeOnly("maven.modrinth:neapolitan:RQ5qgaUC")
     runtimeOnly("maven.modrinth:spawn-mod:OgmUYgeL")
     runtimeOnly("maven.modrinth:teallib:lZTBRemW")

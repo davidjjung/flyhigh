@@ -1,5 +1,6 @@
 package com.davigj.fly_high.core;
 
+import com.davigj.fly_high.core.other.FHClientCompat;
 import com.davigj.fly_high.core.other.compat.BBCompat;
 import com.davigj.fly_high.core.registry.FHItems;
 import net.neoforged.bus.api.IEventBus;
@@ -29,9 +30,7 @@ public class FlyHigh {
     }
 
     private void clientSetup(FMLClientSetupEvent event) {
-        event.enqueueWork(() -> {
-
-        });
+        event.enqueueWork(FHClientCompat::register);
     }
 
     private void dataSetup(GatherDataEvent event) {
